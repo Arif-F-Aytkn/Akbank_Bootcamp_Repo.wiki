@@ -1,0 +1,6 @@
+* [[Ana Sayfa|Home]]
+* [[Kurulum ve Kullanım|Installation-Usage]]
+* [[Veri ve Yöntem|Data-Methodology]]
+* [[Model Mimarisi|Model-Architecture]]
+* [[Sonuçlar|Results]]
+* [[Gelecek Planları|Roadmap]]
